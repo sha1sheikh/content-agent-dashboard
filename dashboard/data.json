@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T23:37:22.044Z",
+  "fetchedAt": "2026-12-16T01:40:36.164Z",
   "me": {
     "handle": "shawon_sheikh",
     "followersCount": 1326,
@@ -27,7 +27,7 @@
         "timestamp": "2026-11-10T15:40:51.000Z",
         "likesCount": 170,
         "commentsCount": 7,
-        "viewCount": 4875,
+        "viewCount": 4876,
         "engagementProxy": 184
       },
       {
@@ -49,7 +49,7 @@
         "timestamp": "2026-10-11T15:16:32.000Z",
         "likesCount": 123,
         "commentsCount": 12,
-        "viewCount": 2850,
+        "viewCount": 2851,
         "engagementProxy": 147
       },
       {
@@ -137,7 +137,7 @@
         "timestamp": "2026-11-02T12:30:06.000Z",
         "likesCount": 47,
         "commentsCount": 0,
-        "viewCount": 1790,
+        "viewCount": 1791,
         "engagementProxy": 47
       },
       {
@@ -192,7 +192,7 @@
         "timestamp": "2026-09-06T16:03:07.000Z",
         "likesCount": 44,
         "commentsCount": 4,
-        "viewCount": 1562,
+        "viewCount": 1563,
         "engagementProxy": 52
       },
       {
@@ -247,7 +247,7 @@
         "timestamp": "2026-10-31T15:57:25.000Z",
         "likesCount": 46,
         "commentsCount": 2,
-        "viewCount": 1237,
+        "viewCount": 1238,
         "engagementProxy": 50
       },
       {
@@ -577,7 +577,7 @@
         "timestamp": "2026-11-10T16:05:37.000Z",
         "likesCount": 9,
         "commentsCount": 0,
-        "viewCount": 569,
+        "viewCount": 570,
         "engagementProxy": 9
       },
       {
@@ -1213,10 +1213,10 @@
         "type": "Sidecar",
         "caption": "The Irish weather, the British wardrobe",
         "timestamp": "2026-11-29T10:13:11.000Z",
-        "likesCount": 121,
+        "likesCount": 120,
         "commentsCount": 19,
         "viewCount": null,
-        "engagementProxy": 159
+        "engagementProxy": 158
       },
       {
         "id": "3889118654705224081",
@@ -1274,17 +1274,6 @@
         "engagementProxy": 16
       },
       {
-        "id": "4012366634962232253",
-        "url": "https://www.instagram.com/p/DeuyjIxjaO98CB8BTuD_ky_sqpNtFZC4uB95_U0/",
-        "type": "Sidecar",
-        "caption": "Looking for 15 people to test Sabr before it goes public.\n\nSabr is a burnout forecasting app. About a minute a day: three quick taps, a weekly view of where your load is heading, and a nudge when it s",
-        "timestamp": "2026-10-20T21:23:17.000Z",
-        "likesCount": 7,
-        "commentsCount": 4,
-        "viewCount": null,
-        "engagementProxy": 15
-      },
-      {
         "id": "4001571464511521860",
         "url": "https://www.instagram.com/p/DeIcAu1jIRE/",
         "type": "Sidecar",
@@ -1296,15 +1285,15 @@
         "engagementProxy": 15
       },
       {
-        "id": "4002202332654492621",
-        "url": "https://www.instagram.com/p/DeKrdElHFvN/",
+        "id": "4012366634962232253",
+        "url": "https://www.instagram.com/p/DeuyjIxjaO98CB8BTuD_ky_sqpNtFZC4uB95_U0/",
         "type": "Sidecar",
-        "caption": "We handed people the deen and the culture it arrived in as one parcel. Then we wondered why some of them never came back.\n\nThis week's newsletter is about what went wrong with dawah in the UK, and wha",
-        "timestamp": "2026-10-06T20:48:38.000Z",
-        "likesCount": 10,
-        "commentsCount": 0,
+        "caption": "Looking for 15 people to test Sabr before it goes public.\n\nSabr is a burnout forecasting app. About a minute a day: three quick taps, a weekly view of where your load is heading, and a nudge when it s",
+        "timestamp": "2026-10-20T21:23:17.000Z",
+        "likesCount": 7,
+        "commentsCount": 4,
         "viewCount": null,
-        "engagementProxy": 10
+        "engagementProxy": 15
       },
       {
         "id": "4002715990466773189",
@@ -1312,6 +1301,17 @@
         "type": "Sidecar",
         "caption": "Everyone has an opinion on whether Muslims should leave the West.\n\nI'm less interested in the answer than in what we're using to decide. Most of the reasons I hear would work just as well in a relocat",
         "timestamp": "2026-10-07T13:49:11.000Z",
+        "likesCount": 10,
+        "commentsCount": 0,
+        "viewCount": null,
+        "engagementProxy": 10
+      },
+      {
+        "id": "4002202332654492621",
+        "url": "https://www.instagram.com/p/DeKrdElHFvN/",
+        "type": "Sidecar",
+        "caption": "We handed people the deen and the culture it arrived in as one parcel. Then we wondered why some of them never came back.\n\nThis week's newsletter is about what went wrong with dawah in the UK, and wha",
+        "timestamp": "2026-10-06T20:48:38.000Z",
         "likesCount": 10,
         "commentsCount": 0,
         "viewCount": null,
@@ -1352,10 +1352,10 @@
           "type": "Video",
           "caption": "Do you rush your prayers?\n\n#Salah #Prayer",
           "timestamp": "2026-11-24T18:09:46.000Z",
-          "likesCount": 33151,
-          "commentsCount": 524,
-          "viewCount": 486827,
-          "engagementProxy": 34199
+          "likesCount": 33570,
+          "commentsCount": 531,
+          "viewCount": 493270,
+          "engagementProxy": 34632
         },
         {
           "id": "4028755399465522169",
@@ -1363,10 +1363,10 @@
           "type": "Video",
           "caption": "Should doctors be rich?🤑\n\nBuilding wealth is necessary to exist and pay for life, so why not..\n\nDoctors are usually hated for being wealthy, for owning nice cars and watches and having good lives\n\nSo",
           "timestamp": "2026-11-12T12:07:09.000Z",
-          "likesCount": 5622,
-          "commentsCount": 76,
-          "viewCount": 179367,
-          "engagementProxy": 5774
+          "likesCount": 5643,
+          "commentsCount": 78,
+          "viewCount": 179944,
+          "engagementProxy": 5799
         },
         {
           "id": "4027348043633374882",
@@ -1374,10 +1374,10 @@
           "type": "Video",
           "caption": "Is this the Future of Healthcare?🩺\n\nI visited @neko in Manchester for a 1-hour full health scan & medical consultation including: \n\n• AI & Dermoscope Skin Analysis\n• Blood Test (Lipids, RBC/WBC, HbA1",
           "timestamp": "2026-11-10T13:30:48.000Z",
-          "likesCount": 1837,
+          "likesCount": 1839,
           "commentsCount": 80,
-          "viewCount": 110315,
-          "engagementProxy": 1997
+          "viewCount": 110346,
+          "engagementProxy": 1999
         },
         {
           "id": "4042734231716377837",
@@ -1385,10 +1385,10 @@
           "type": "Video",
           "caption": "رجال الفجر | Men of Fajr",
           "timestamp": "2026-12-01T19:01:03.000Z",
-          "likesCount": 6844,
-          "commentsCount": 136,
-          "viewCount": 106100,
-          "engagementProxy": 7116
+          "likesCount": 6850,
+          "commentsCount": 137,
+          "viewCount": 106305,
+          "engagementProxy": 7124
         },
         {
           "id": "4042586064886728140",
@@ -1396,10 +1396,10 @@
           "type": "Video",
           "caption": "Can AI answer Islam? 🤔\n\nGeneral AI can sound confident even when it gets religious questions wrong.\n\n@qaf.app is designed around Islamic sources and lets you explore references and madhhab-specific a",
           "timestamp": "2026-12-01T14:05:00.000Z",
-          "likesCount": 2392,
-          "commentsCount": 29,
-          "viewCount": 66382,
-          "engagementProxy": 2450
+          "likesCount": 2415,
+          "commentsCount": 30,
+          "viewCount": 66959,
+          "engagementProxy": 2475
         },
         {
           "id": "4036182422365734303",
@@ -1409,7 +1409,7 @@
           "timestamp": "2026-11-22T18:05:47.000Z",
           "likesCount": 704,
           "commentsCount": 8,
-          "viewCount": 63456,
+          "viewCount": 63518,
           "engagementProxy": 720
         },
         {
@@ -1418,10 +1418,10 @@
           "type": "Video",
           "caption": "What can Musa teach us? 🤲\n\nThe story of Prophet Musa (AS) offers lessons in courage, patience and trusting Allah through uncertainty.\n\nHow can we apply those lessons to the challenges we face today?\n",
           "timestamp": "2026-11-24T17:51:43.000Z",
-          "likesCount": 2243,
+          "likesCount": 2254,
           "commentsCount": 20,
-          "viewCount": 45761,
-          "engagementProxy": 2283
+          "viewCount": 45908,
+          "engagementProxy": 2294
         },
         {
           "id": "4047869140002992429",
@@ -1429,10 +1429,10 @@
           "type": "Video",
           "caption": "👇🏽 Comment INTERESTED for full info!\n\nIslam has a whole world of teaching on medicine, mental health, psychology and the soul that you may have missed. \n\nCome to the Muslim Mental Health Conference ",
           "timestamp": "2026-12-08T21:01:29.000Z",
-          "likesCount": 1629,
-          "commentsCount": 1339,
-          "viewCount": 40887,
-          "engagementProxy": 4307
+          "likesCount": 1683,
+          "commentsCount": 1417,
+          "viewCount": 42156,
+          "engagementProxy": 4517
         },
         {
           "id": "4037689265869712407",
@@ -1440,10 +1440,10 @@
           "type": "Video",
           "caption": "Is Gen Z too sensitive? ❄️\n\nBeing open about emotions and developing resilience don't have to be opposites.\n\nHow can our generation get better at handling criticism, discomfort and disagreement?\n\n#Gen",
           "timestamp": "2026-11-24T19:55:51.000Z",
-          "likesCount": 1220,
+          "likesCount": 1223,
           "commentsCount": 15,
-          "viewCount": 37563,
-          "engagementProxy": 1250
+          "viewCount": 37647,
+          "engagementProxy": 1253
         },
         {
           "id": "4041818455639750972",
@@ -1451,10 +1451,10 @@
           "type": "Video",
           "caption": "NVIDIA affair, stock market crash…\n\nwhile this was happening, you missed the floods in G***. \n\nThey destroyed the temporary accommodation of many refugees. \n\nNow they’re in need of rehousing and nobod",
           "timestamp": "2026-11-30T12:39:29.000Z",
-          "likesCount": 1902,
+          "likesCount": 1904,
           "commentsCount": 179,
-          "viewCount": 35798,
-          "engagementProxy": 2260
+          "viewCount": 35843,
+          "engagementProxy": 2262
         },
         {
           "id": "4034069648802942469",
@@ -1464,7 +1464,7 @@
           "timestamp": "2026-11-19T20:03:55.000Z",
           "likesCount": 394,
           "commentsCount": 5,
-          "viewCount": 34263,
+          "viewCount": 34278,
           "engagementProxy": 404
         },
         {
@@ -1473,10 +1473,10 @@
           "type": "Video",
           "caption": "What did father teach? 🤍\n\nMy father taught me to pursue opportunity, thank Allah for every blessing, travel, care for the women in my life and remember that a peaceful family is priceless.\n\nWhich les",
           "timestamp": "2026-11-19T18:06:01.000Z",
-          "likesCount": 1936,
+          "likesCount": 1939,
           "commentsCount": 51,
-          "viewCount": 32291,
-          "engagementProxy": 2038
+          "viewCount": 32345,
+          "engagementProxy": 2041
         },
         {
           "id": "4025345634736437734",
@@ -1486,7 +1486,7 @@
           "timestamp": "2026-11-07T19:22:54.000Z",
           "likesCount": 270,
           "commentsCount": 8,
-          "viewCount": 31104,
+          "viewCount": 31129,
           "engagementProxy": 286
         },
         {
@@ -1495,10 +1495,10 @@
           "type": "Video",
           "caption": "How to HIDE your journal 📝 \n\nI shouldn’t have to make this video but some households aren’t in the best shape and I think it might help someone. \n\nIf you don’t journal btw, I highly recommend you do ",
           "timestamp": "2026-10-30T13:24:29.000Z",
-          "likesCount": 749,
+          "likesCount": 750,
           "commentsCount": 29,
-          "viewCount": 28277,
-          "engagementProxy": 807
+          "viewCount": 28300,
+          "engagementProxy": 808
         },
         {
           "id": "4049198917110813508",
@@ -1506,10 +1506,10 @@
           "type": "Video",
           "caption": "How to get research opportunities & build a portfolio as a medical student/doctor \n\n#medstudent #doctor #medicalcv #medicalresearch #medtok",
           "timestamp": "2026-12-10T17:10:58.000Z",
-          "likesCount": 554,
+          "likesCount": 617,
           "commentsCount": 17,
-          "viewCount": 24163,
-          "engagementProxy": 588
+          "viewCount": 25851,
+          "engagementProxy": 651
         },
         {
           "id": "4031814111746123228",
@@ -1517,10 +1517,10 @@
           "type": "Video",
           "caption": "↓ Scientific method to reduce stress 😧\n\nDeep breathing is one of the most powerful tools for reducing stress and dealing with emotions like anger, anxiety and fear. If you practice this exercise 3-5 ",
           "timestamp": "2026-11-16T17:22:43.000Z",
-          "likesCount": 949,
+          "likesCount": 950,
           "commentsCount": 12,
-          "viewCount": 23891,
-          "engagementProxy": 973
+          "viewCount": 23925,
+          "engagementProxy": 974
         },
         {
           "id": "4030432220280029508",
@@ -1530,7 +1530,7 @@
           "timestamp": "2026-11-14T19:37:18.000Z",
           "likesCount": 705,
           "commentsCount": 20,
-          "viewCount": 23017,
+          "viewCount": 23022,
           "engagementProxy": 745
         },
         {
@@ -1541,7 +1541,7 @@
           "timestamp": "2026-11-26T11:02:27.000Z",
           "likesCount": 482,
           "commentsCount": 17,
-          "viewCount": 22742,
+          "viewCount": 22781,
           "engagementProxy": 516
         },
         {
@@ -1552,7 +1552,7 @@
           "timestamp": "2026-11-19T19:01:22.000Z",
           "likesCount": 151,
           "commentsCount": 5,
-          "viewCount": 22682,
+          "viewCount": 22693,
           "engagementProxy": 161
         },
         {
@@ -1562,9 +1562,9 @@
           "caption": "DM me if you’d like mentorship. \n\nHere’s part 4 of my advice for your 20s, lmk your thoughts on this set 👀\n\nSave this & share it with your kids 👇🏽\n\n#advice #20s #mentorship",
           "timestamp": "2026-11-09T15:35:58.000Z",
           "likesCount": 803,
-          "commentsCount": 24,
-          "viewCount": 21375,
-          "engagementProxy": 851
+          "commentsCount": 22,
+          "viewCount": 21387,
+          "engagementProxy": 847
         },
         {
           "id": "4044183124898934546",
@@ -1572,10 +1572,10 @@
           "type": "Video",
           "caption": "Can you switch off? 📵\n\nA separate work number lets me stay reachable for family without being constantly available for business.\n\nIt's a simple boundary that makes taking time off easier. Want a tuto",
           "timestamp": "2026-12-03T18:57:46.000Z",
-          "likesCount": 357,
+          "likesCount": 360,
           "commentsCount": 8,
-          "viewCount": 20665,
-          "engagementProxy": 373
+          "viewCount": 20883,
+          "engagementProxy": 376
         },
         {
           "id": "4034686909321443038",
@@ -1585,7 +1585,7 @@
           "timestamp": "2026-11-20T16:39:17.000Z",
           "likesCount": 381,
           "commentsCount": 16,
-          "viewCount": 18117,
+          "viewCount": 18139,
           "engagementProxy": 413
         },
         {
@@ -1594,10 +1594,10 @@
           "type": "Video",
           "caption": "How to travel like a pro ✈️",
           "timestamp": "2026-11-29T23:12:49.000Z",
-          "likesCount": 272,
+          "likesCount": 274,
           "commentsCount": 7,
-          "viewCount": 17672,
-          "engagementProxy": 286
+          "viewCount": 17711,
+          "engagementProxy": 288
         },
         {
           "id": "4029534589470514565",
@@ -1607,7 +1607,7 @@
           "timestamp": "2026-11-13T13:54:24.000Z",
           "likesCount": 455,
           "commentsCount": 21,
-          "viewCount": 16728,
+          "viewCount": 16733,
           "engagementProxy": 497
         },
         {
@@ -1616,21 +1616,10 @@
           "type": "Video",
           "caption": "Why have two numbers? 📱\n\nSeparate work and personal calls, keep notes on new contacts, create a business profile and switch off when you're away.\n\nA pay-as-you-go SIM and WhatsApp Business @whatsapp ",
           "timestamp": "2026-12-07T11:04:11.000Z",
-          "likesCount": 246,
+          "likesCount": 252,
           "commentsCount": 2,
-          "viewCount": 15784,
-          "engagementProxy": 250
-        },
-        {
-          "id": "4045393587901764009",
-          "url": "https://www.instagram.com/p/DgkIAjnhxGp/",
-          "type": "Video",
-          "caption": "Need a work number? 📲\n\nI bought a £10 pay-as-you-go SIM and registered it with WhatsApp Business @whatsapp, keeping my existing WhatsApp separate.\n\nAdd your profile, website and contact notes, and us",
-          "timestamp": "2026-12-05T11:03:09.000Z",
-          "likesCount": 156,
-          "commentsCount": 4,
-          "viewCount": 12959,
-          "engagementProxy": 164
+          "viewCount": 16224,
+          "engagementProxy": 256
         },
         {
           "id": "4051987053338190126",
@@ -1638,10 +1627,21 @@
           "type": "Video",
           "caption": "Can you motivate yourself? 🧠\n\nI keep a reminder from my first year of medical school on my desk. Reading it reconnects me with the person who started this journey.\n\nWrite something today that your fu",
           "timestamp": "2026-12-14T13:23:04.000Z",
-          "likesCount": 257,
+          "likesCount": 318,
           "commentsCount": 3,
-          "viewCount": 12107,
-          "engagementProxy": 263
+          "viewCount": 15286,
+          "engagementProxy": 324
+        },
+        {
+          "id": "4045393587901764009",
+          "url": "https://www.instagram.com/p/DgkIAjnhxGp/",
+          "type": "Video",
+          "caption": "Need a work number? 📲\n\nI bought a £10 pay-as-you-go SIM and registered it with WhatsApp Business @whatsapp, keeping my existing WhatsApp separate.\n\nAdd your profile, website and contact notes, and us",
+          "timestamp": "2026-12-05T11:03:09.000Z",
+          "likesCount": 158,
+          "commentsCount": 4,
+          "viewCount": 13178,
+          "engagementProxy": 166
         },
         {
           "id": "4019310784575745494",
@@ -1690,7 +1690,7 @@
           "timestamp": "2026-08-15T10:53:31.000Z",
           "likesCount": 5606,
           "commentsCount": 206,
-          "viewCount": 128539,
+          "viewCount": 128542,
           "engagementProxy": 6018
         },
         {
@@ -1701,7 +1701,7 @@
           "timestamp": "2026-08-09T16:47:10.000Z",
           "likesCount": 5762,
           "commentsCount": 14,
-          "viewCount": 121671,
+          "viewCount": 121674,
           "engagementProxy": 5790
         },
         {
@@ -1710,10 +1710,10 @@
           "type": "Video",
           "caption": "Hope and Haven for Refugees Organization\nIn Cooperation with the Humanitarian Aid Commission (HAC)\n\nDate: 17 August 2026\nLocation: Sheikan Locality, North Kordofan State – El Obeid\nPrepared by: Aisha ",
           "timestamp": "2026-08-18T17:47:23.000Z",
-          "likesCount": 9154,
+          "likesCount": 9153,
           "commentsCount": 11,
-          "viewCount": 86408,
-          "engagementProxy": 9176
+          "viewCount": 86413,
+          "engagementProxy": 9175
         },
         {
           "id": "3999184402993689960",
@@ -1721,10 +1721,10 @@
           "type": "Video",
           "caption": "@saffanabanana at our 10 Year Anniversary celebration. She reminded us all once we understand the concept of ‘la hawla wala quwwata illa billah’ (there is no power nor strength except through Allah), ",
           "timestamp": "2026-10-02T16:54:01.000Z",
-          "likesCount": 6141,
+          "likesCount": 6158,
           "commentsCount": 86,
-          "viewCount": 85692,
-          "engagementProxy": 6313
+          "viewCount": 85944,
+          "engagementProxy": 6330
         },
         {
           "id": "3986943190050785023",
@@ -1732,10 +1732,10 @@
           "type": "Video",
           "caption": "We are very weak, divided. We're also extremely profitable. So why not divide. Also, if you still believe it's a protest, I'm just going to need you to even attempt something like that. No matter how ",
           "timestamp": "2026-09-15T19:33:56.000Z",
-          "likesCount": 6179,
+          "likesCount": 6180,
           "commentsCount": 74,
-          "viewCount": 82339,
-          "engagementProxy": 6327
+          "viewCount": 82348,
+          "engagementProxy": 6328
         },
         {
           "id": "3981794821309329208",
@@ -1745,7 +1745,7 @@
           "timestamp": "2026-09-08T17:07:04.000Z",
           "likesCount": 5521,
           "commentsCount": 40,
-          "viewCount": 74708,
+          "viewCount": 74718,
           "engagementProxy": 5601
         },
         {
@@ -1754,10 +1754,10 @@
           "type": "Video",
           "caption": "Episode 2 of the public speaking series called \n\nHey, stop speaking like that. \n\nPlease have one thing, then please keep everything focused around this one very important point you need me to understa",
           "timestamp": "2026-11-08T21:30:57.000Z",
-          "likesCount": 3529,
+          "likesCount": 3534,
           "commentsCount": 33,
-          "viewCount": 71459,
-          "engagementProxy": 3595
+          "viewCount": 71560,
+          "engagementProxy": 3600
         },
         {
           "id": "3989867194214426687",
@@ -1767,7 +1767,7 @@
           "timestamp": "2026-09-19T20:26:09.000Z",
           "likesCount": 6061,
           "commentsCount": 429,
-          "viewCount": 62046,
+          "viewCount": 62065,
           "engagementProxy": 6919
         },
         {
@@ -1776,10 +1776,10 @@
           "type": "Video",
           "caption": "Hey, stop reading like that \n\nWe don't do slander here. Stop tryna bucket. It's not a good look for humanity \n\nAlright everyone see you in the next one because it's gonna be a sticky one still \n\n#medi",
           "timestamp": "2026-08-23T18:39:30.000Z",
-          "likesCount": 4233,
+          "likesCount": 4232,
           "commentsCount": 100,
-          "viewCount": 50558,
-          "engagementProxy": 4433
+          "viewCount": 50562,
+          "engagementProxy": 4432
         },
         {
           "id": "4048439648110111027",
@@ -1787,10 +1787,10 @@
           "type": "Video",
           "caption": "In this odd episode of hey stop speaking like that, I'm saying sometimes it's better to not speak. Sometimes I am silent on this app because I don't have a thing good enough to say. And I love that fo",
           "timestamp": "2026-12-09T15:56:01.000Z",
-          "likesCount": 3342,
+          "likesCount": 3514,
           "commentsCount": 62,
-          "viewCount": 43797,
-          "engagementProxy": 3466
+          "viewCount": 46037,
+          "engagementProxy": 3638
         },
         {
           "id": "3965927667700677080",
@@ -1798,10 +1798,10 @@
           "type": "Video",
           "caption": "@saffanabanana on how to fortify your mind",
           "timestamp": "2026-08-17T19:38:46.000Z",
-          "likesCount": 2126,
+          "likesCount": 2127,
           "commentsCount": 28,
-          "viewCount": 38736,
-          "engagementProxy": 2182
+          "viewCount": 38743,
+          "engagementProxy": 2183
         },
         {
           "id": "4023956912568772077",
@@ -1811,7 +1811,7 @@
           "timestamp": "2026-11-05T21:13:02.000Z",
           "likesCount": 2454,
           "commentsCount": 48,
-          "viewCount": 35299,
+          "viewCount": 35312,
           "engagementProxy": 2550
         },
         {
@@ -1822,7 +1822,7 @@
           "timestamp": "2026-08-14T21:00:27.000Z",
           "likesCount": 1602,
           "commentsCount": 33,
-          "viewCount": 34479,
+          "viewCount": 34482,
           "engagementProxy": 1668
         },
         {
@@ -1833,7 +1833,7 @@
           "timestamp": "2026-09-10T13:15:57.000Z",
           "likesCount": 2044,
           "commentsCount": 40,
-          "viewCount": 30618,
+          "viewCount": 30624,
           "engagementProxy": 2124
         },
         {
@@ -1844,7 +1844,7 @@
           "timestamp": "2026-08-24T17:19:48.000Z",
           "likesCount": 1919,
           "commentsCount": 40,
-          "viewCount": 28793,
+          "viewCount": 28798,
           "engagementProxy": 1999
         },
         {
@@ -1855,7 +1855,7 @@
           "timestamp": "2026-08-18T19:15:42.000Z",
           "likesCount": 379,
           "commentsCount": 5,
-          "viewCount": 27526,
+          "viewCount": 27533,
           "engagementProxy": 389
         },
         {
@@ -1864,10 +1864,10 @@
           "type": "Video",
           "caption": "This is part 3. I apologise this is late. But to be honest I was doing lots of stuff. And I didn't want to edit it. But I edited it. So here it is. Here's how to outperform other public speakers, simp",
           "timestamp": "2026-11-18T20:13:36.000Z",
-          "likesCount": 1000,
+          "likesCount": 1004,
           "commentsCount": 6,
-          "viewCount": 25632,
-          "engagementProxy": 1012
+          "viewCount": 25671,
+          "engagementProxy": 1016
         },
         {
           "id": "3971681060355534788",
@@ -1875,10 +1875,10 @@
           "type": "Video",
           "caption": "We love a good story arc. But hey, stop reading like that. Keep your whites about you. 🌝\n\nThose too. \n\nSeriously, I hope you keep your critical thinking brain ONNNN. Engaged. Like your core during pi",
           "timestamp": "2026-08-25T18:17:52.000Z",
-          "likesCount": 1692,
+          "likesCount": 1693,
           "commentsCount": 25,
-          "viewCount": 25174,
-          "engagementProxy": 1742
+          "viewCount": 25181,
+          "engagementProxy": 1743
         },
         {
           "id": "3962819316208933267",
@@ -1888,7 +1888,7 @@
           "timestamp": "2026-08-13T12:43:03.000Z",
           "likesCount": 842,
           "commentsCount": 31,
-          "viewCount": 21215,
+          "viewCount": 21218,
           "engagementProxy": 904
         },
         {
@@ -1899,7 +1899,7 @@
           "timestamp": "2026-09-04T14:15:16.000Z",
           "likesCount": 1464,
           "commentsCount": 30,
-          "viewCount": 20998,
+          "viewCount": 21006,
           "engagementProxy": 1524
         },
         {
@@ -1910,7 +1910,7 @@
           "timestamp": "2026-08-02T18:06:10.000Z",
           "likesCount": 671,
           "commentsCount": 10,
-          "viewCount": 19465,
+          "viewCount": 19467,
           "engagementProxy": 691
         },
         {
@@ -1919,10 +1919,10 @@
           "type": "Video",
           "caption": "The next episode is what should have been the first episode. \n\nBut as for this episode.... You won't do the boring stuff and everyone is afraid to tell you to do the boring stuff so you keep not doing",
           "timestamp": "2026-12-02T17:59:53.000Z",
-          "likesCount": 683,
+          "likesCount": 688,
           "commentsCount": 17,
-          "viewCount": 15231,
-          "engagementProxy": 717
+          "viewCount": 15335,
+          "engagementProxy": 722
         },
         {
           "id": "4047708558785364884",
@@ -1930,10 +1930,10 @@
           "type": "Video",
           "caption": "Sometimes do your job and leave. Yes take feedback, yes use it to improve, but that should cost you time, not self worth. Keep it fresh keep it moving keep it sincere. \n\nOkay. Keep it locked here. Mor",
           "timestamp": "2026-12-08T15:44:02.000Z",
-          "likesCount": 422,
+          "likesCount": 430,
           "commentsCount": 13,
-          "viewCount": 14804,
-          "engagementProxy": 448
+          "viewCount": 15292,
+          "engagementProxy": 456
         },
         {
           "id": "4046982968191762147",
@@ -1941,10 +1941,10 @@
           "type": "Video",
           "caption": "This may be why you're speaking slots get polite applause and not much else, Which by the way is not bad. It is just normal. But we are not trying to be normal, we are trying to be exceptional. And to",
           "timestamp": "2026-12-07T15:41:34.000Z",
-          "likesCount": 667,
-          "commentsCount": 15,
-          "viewCount": 13475,
-          "engagementProxy": 697
+          "likesCount": 676,
+          "commentsCount": 16,
+          "viewCount": 13696,
+          "engagementProxy": 708
         },
         {
           "id": "4047162618068980764",
@@ -1952,10 +1952,10 @@
           "type": "Video",
           "caption": "Trying this out. I don't know. Listen. People asked and I answered. Now there's a 33 minute video of me talking about this on the internet. \n\nIt's on YouTube so go watch it if you want to improve your",
           "timestamp": "2026-12-07T21:37:44.000Z",
-          "likesCount": 250,
+          "likesCount": 259,
           "commentsCount": 5,
-          "viewCount": 11113,
-          "engagementProxy": 260
+          "viewCount": 11364,
+          "engagementProxy": 269
         },
         {
           "id": "4047707977706595747",
@@ -1963,10 +1963,10 @@
           "type": "Video",
           "caption": "",
           "timestamp": "2026-12-08T15:40:58.000Z",
-          "likesCount": 166,
+          "likesCount": 170,
           "commentsCount": 1,
-          "viewCount": 8179,
-          "engagementProxy": 168
+          "viewCount": 8424,
+          "engagementProxy": 172
         },
         {
           "id": "4006790000730756118",
@@ -1976,7 +1976,7 @@
           "timestamp": "2026-10-13T04:49:27.000Z",
           "likesCount": 29,
           "commentsCount": 0,
-          "viewCount": 4291,
+          "viewCount": 4296,
           "engagementProxy": 29
         },
         {
@@ -2024,10 +2024,10 @@
           "type": "Video",
           "caption": "",
           "timestamp": "2026-09-28T18:16:18.000Z",
-          "likesCount": 44512,
+          "likesCount": 44566,
           "commentsCount": 683,
-          "viewCount": 619541,
-          "engagementProxy": 45878
+          "viewCount": 620653,
+          "engagementProxy": 45932
         },
         {
           "id": "3982621683705122253",
@@ -2035,10 +2035,10 @@
           "type": "Video",
           "caption": "",
           "timestamp": "2026-09-09T20:26:45.000Z",
-          "likesCount": 2476,
-          "commentsCount": 27,
-          "viewCount": 95301,
-          "engagementProxy": 2530
+          "likesCount": 2483,
+          "commentsCount": 28,
+          "viewCount": 95421,
+          "engagementProxy": 2539
         },
         {
           "id": "4002820190315466275",
@@ -2046,10 +2046,10 @@
           "type": "Video",
           "caption": "",
           "timestamp": "2026-10-07T17:23:38.000Z",
-          "likesCount": 3887,
+          "likesCount": 3892,
           "commentsCount": 55,
-          "viewCount": 64187,
-          "engagementProxy": 3997
+          "viewCount": 64257,
+          "engagementProxy": 4002
         },
         {
           "id": "3981113939786054973",
@@ -2057,10 +2057,10 @@
           "type": "Video",
           "caption": "I don’t usually engage with content like this, however, this is one of many examples of “influential” people making irresponsible posts that only further misguide the youth.\n\nRed pill influenced conte",
           "timestamp": "2026-09-07T18:31:56.000Z",
-          "likesCount": 2659,
-          "commentsCount": 217,
-          "viewCount": 55943,
-          "engagementProxy": 3093
+          "likesCount": 2658,
+          "commentsCount": 215,
+          "viewCount": 55969,
+          "engagementProxy": 3088
         },
         {
           "id": "3988437606096495270",
@@ -2070,7 +2070,7 @@
           "timestamp": "2026-09-17T21:00:04.000Z",
           "likesCount": 2349,
           "commentsCount": 19,
-          "viewCount": 52540,
+          "viewCount": 52550,
           "engagementProxy": 2387
         },
         {
@@ -2079,10 +2079,10 @@
           "type": "Video",
           "caption": "Not being confrontational costs you more than you realise.\n\nYou avoid uncomfortable conversations, build resentment towards people, and eventually lose opportunities and confidence in yourself.\n\nComme",
           "timestamp": "2026-11-25T19:30:43.000Z",
-          "likesCount": 1947,
+          "likesCount": 1973,
           "commentsCount": 30,
-          "viewCount": 48937,
-          "engagementProxy": 2007
+          "viewCount": 49561,
+          "engagementProxy": 2033
         },
         {
           "id": "3976105490253064654",
@@ -2090,10 +2090,10 @@
           "type": "Video",
           "caption": "Overthinking comes from an addiction to clarity and certainty.",
           "timestamp": "2026-08-31T20:42:32.000Z",
-          "likesCount": 1684,
+          "likesCount": 1683,
           "commentsCount": 11,
-          "viewCount": 37529,
-          "engagementProxy": 1706
+          "viewCount": 37533,
+          "engagementProxy": 1705
         },
         {
           "id": "3995685156477614352",
@@ -2103,7 +2103,7 @@
           "timestamp": "2026-09-27T21:00:10.000Z",
           "likesCount": 1365,
           "commentsCount": 19,
-          "viewCount": 34783,
+          "viewCount": 34792,
           "engagementProxy": 1403
         },
         {
@@ -2112,10 +2112,10 @@
           "type": "Video",
           "caption": "",
           "timestamp": "2026-08-29T20:46:25.000Z",
-          "likesCount": 831,
+          "likesCount": 830,
           "commentsCount": 18,
-          "viewCount": 23858,
-          "engagementProxy": 867
+          "viewCount": 23862,
+          "engagementProxy": 866
         },
         {
           "id": "3990632872129915356",
@@ -2125,7 +2125,7 @@
           "timestamp": "2026-09-20T21:44:08.000Z",
           "likesCount": 1080,
           "commentsCount": 22,
-          "viewCount": 23169,
+          "viewCount": 23172,
           "engagementProxy": 1124
         },
         {
@@ -2134,10 +2134,10 @@
           "type": "Video",
           "caption": "Comment “COHORT” if your communication is costing you opportunities.\n\nI’ll send you the details of HSR, my 8-week communication bootcamp.",
           "timestamp": "2026-11-21T18:37:30.000Z",
-          "likesCount": 882,
-          "commentsCount": 53,
-          "viewCount": 22972,
-          "engagementProxy": 988
+          "likesCount": 883,
+          "commentsCount": 54,
+          "viewCount": 23026,
+          "engagementProxy": 991
         },
         {
           "id": "3974727057169171072",
@@ -2147,7 +2147,7 @@
           "timestamp": "2026-08-29T23:00:05.000Z",
           "likesCount": 1153,
           "commentsCount": 9,
-          "viewCount": 21822,
+          "viewCount": 21826,
           "engagementProxy": 1171
         },
         {
@@ -2158,7 +2158,7 @@
           "timestamp": "2026-09-27T19:04:52.000Z",
           "likesCount": 906,
           "commentsCount": 19,
-          "viewCount": 21084,
+          "viewCount": 21090,
           "engagementProxy": 944
         },
         {
@@ -2167,10 +2167,10 @@
           "type": "Video",
           "caption": "Give this one a good listen 👊🏽",
           "timestamp": "2026-10-12T19:00:05.000Z",
-          "likesCount": 877,
+          "likesCount": 878,
           "commentsCount": 13,
-          "viewCount": 19020,
-          "engagementProxy": 903
+          "viewCount": 19028,
+          "engagementProxy": 904
         },
         {
           "id": "3972574496474335438",
@@ -2180,7 +2180,7 @@
           "timestamp": "2026-08-26T23:44:56.000Z",
           "likesCount": 577,
           "commentsCount": 10,
-          "viewCount": 18557,
+          "viewCount": 18561,
           "engagementProxy": 597
         },
         {
@@ -2189,10 +2189,10 @@
           "type": "Video",
           "caption": "",
           "timestamp": "2026-09-06T21:04:42.000Z",
-          "likesCount": 554,
+          "likesCount": 553,
           "commentsCount": 7,
-          "viewCount": 16986,
-          "engagementProxy": 568
+          "viewCount": 16990,
+          "engagementProxy": 567
         },
         {
           "id": "3988316787458654266",
@@ -2202,7 +2202,7 @@
           "timestamp": "2026-09-17T17:00:04.000Z",
           "likesCount": 432,
           "commentsCount": 16,
-          "viewCount": 16663,
+          "viewCount": 16667,
           "engagementProxy": 464
         },
         {
@@ -2213,7 +2213,7 @@
           "timestamp": "2026-09-06T23:00:08.000Z",
           "likesCount": 418,
           "commentsCount": 5,
-          "viewCount": 16290,
+          "viewCount": 16295,
           "engagementProxy": 428
         },
         {
@@ -2222,10 +2222,10 @@
           "type": "Video",
           "caption": "Being Emotionally Inaccessible ≠ Emotional Maturity",
           "timestamp": "2026-11-29T17:34:47.000Z",
-          "likesCount": 498,
+          "likesCount": 500,
           "commentsCount": 13,
-          "viewCount": 15589,
-          "engagementProxy": 524
+          "viewCount": 15660,
+          "engagementProxy": 526
         },
         {
           "id": "3985436926990723748",
@@ -2235,7 +2235,7 @@
           "timestamp": "2026-09-13T17:45:37.000Z",
           "likesCount": 490,
           "commentsCount": 5,
-          "viewCount": 15522,
+          "viewCount": 15525,
           "engagementProxy": 500
         },
         {
@@ -2246,7 +2246,7 @@
           "timestamp": "2026-09-12T15:00:04.000Z",
           "likesCount": 312,
           "commentsCount": 4,
-          "viewCount": 15389,
+          "viewCount": 15394,
           "engagementProxy": 320
         },
         {
@@ -2257,7 +2257,7 @@
           "timestamp": "2026-09-13T19:00:05.000Z",
           "likesCount": 521,
           "commentsCount": 5,
-          "viewCount": 14986,
+          "viewCount": 14994,
           "engagementProxy": 531
         },
         {
@@ -2268,7 +2268,7 @@
           "timestamp": "2026-09-17T19:00:06.000Z",
           "likesCount": 238,
           "commentsCount": 6,
-          "viewCount": 14331,
+          "viewCount": 14339,
           "engagementProxy": 250
         },
         {
@@ -2279,7 +2279,7 @@
           "timestamp": "2026-08-29T22:00:06.000Z",
           "likesCount": 490,
           "commentsCount": 7,
-          "viewCount": 13984,
+          "viewCount": 13987,
           "engagementProxy": 504
         },
         {
@@ -2288,10 +2288,10 @@
           "type": "Video",
           "caption": "",
           "timestamp": "2026-09-27T19:04:55.000Z",
-          "likesCount": 421,
+          "likesCount": 422,
           "commentsCount": 8,
-          "viewCount": 13598,
-          "engagementProxy": 437
+          "viewCount": 13603,
+          "engagementProxy": 438
         },
         {
           "id": "3995654999557591142",
@@ -2301,7 +2301,7 @@
           "timestamp": "2026-09-27T20:00:06.000Z",
           "likesCount": 267,
           "commentsCount": 5,
-          "viewCount": 13024,
+          "viewCount": 13030,
           "engagementProxy": 277
         },
         {
@@ -2312,7 +2312,7 @@
           "timestamp": "2026-09-13T21:37:15.000Z",
           "likesCount": 484,
           "commentsCount": 4,
-          "viewCount": 12183,
+          "viewCount": 12188,
           "engagementProxy": 492
         },
         {
@@ -2321,10 +2321,10 @@
           "type": "Video",
           "caption": "Comment “BLANK” if you struggle to communicate in difficult conversations. \n\nBefore any difficult conversation, ask yourself:\n\n\t1. \tWhat do I want to talk about?\n\t2. \tHow do I want this to end?\n\t3. \tA",
           "timestamp": "2026-11-30T17:10:50.000Z",
-          "likesCount": 316,
+          "likesCount": 317,
           "commentsCount": 6,
-          "viewCount": 11559,
-          "engagementProxy": 328
+          "viewCount": 11634,
+          "engagementProxy": 329
         },
         {
           "id": "3980495334805795498",
@@ -2334,7 +2334,7 @@
           "timestamp": "2026-09-06T22:00:04.000Z",
           "likesCount": 307,
           "commentsCount": 10,
-          "viewCount": 10425,
+          "viewCount": 10429,
           "engagementProxy": 327
         },
         {
@@ -2344,9 +2344,9 @@
           "caption": "Comment “HSR” if you want to learn how to communicate confidently at work.\n\nWhen you care about what someone senior thinks of you, you’ll overexplain to overcompensate, and over time it costs you a lo",
           "timestamp": "2026-11-23T19:26:46.000Z",
           "likesCount": 415,
-          "commentsCount": 40,
+          "commentsCount": 39,
           "viewCount": null,
-          "engagementProxy": 495
+          "engagementProxy": 493
         }
       ]
     },
